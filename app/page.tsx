@@ -5,7 +5,7 @@ export default function Home() {
       <h1 className="text-3xl font-bold underline">
         Welcome to the Dashboard UI
       </h1>
-      <Button>Click Me</Button>
+      <Button variant="outline" size="lg">Click Me</Button>
     </div>
   );
 }

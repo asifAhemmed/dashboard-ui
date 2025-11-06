@@ -9,12 +9,13 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import ThemeToggler from "./ThemeToggler";
+import { SidebarTrigger } from "./ui/sidebar";
 
 const Navbar = () => {
   return (
     <nav className="p-4 flex items-center justify-between sticky top-0 bg-background z-10">
       {/* Left side */}
-      collapse button, search bar, etc.
+       <SidebarTrigger />.
       {/* Right side */}
       <div className="flex items-center gap-4">
         <Link href="/">Dashboard UI</Link>
